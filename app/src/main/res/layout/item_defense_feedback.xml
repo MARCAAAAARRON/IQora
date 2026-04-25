@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="@drawable/rounded_bg"
+    android:layout_margin="8dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="8dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📊 AI Rating"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="@color/primary_blue" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/tvScore"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="8/10"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/accent_green"
+            android:padding="6dp"
+            android:background="@drawable/circle_bg" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvFeedback"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Overall feedback"
+        android:textSize="14sp"
+        android:textColor="@color/black"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:id="@+id/tvStrengths"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="✓ Strengths"
+        android:textSize="13sp"
+        android:textColor="@color/accent_green"
+        android:layout_marginBottom="4dp" />
+
+    <TextView
+        android:id="@+id/tvImprovements"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="⚠ Areas to improve"
+        android:textSize="13sp"
+        android:textColor="@color/accent_orange" />
+
+</LinearLayout>

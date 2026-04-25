@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Choose Avatar"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_dark"
+        android:gravity="center"
+        android:layout_marginBottom="16dp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fadeScrollbars="false"
+        android:fillViewport="true"
+        android:scrollbarStyle="outsideOverlay">
+
+        <GridLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:columnCount="4"
+            android:orientation="horizontal"
+            android:layout_gravity="center">
+
+            <ImageView android:id="@+id/avatar1" android:layout_width="60dp" android:layout_height="60dp" android:layout_margin="4dp" android:src="@drawable/avatar_1" android:scaleType="centerCrop" android:clickable="true" android:focusable="true" android:elevation="2dp" />
+            <ImageView android:id="@+id/avatar2" android:layout_width="60dp" android:layout_height="60dp" android:layout_margin="4dp" android:src="@drawable/avatar_2" android:scaleType="centerCrop" android:clickable="true" android:focusable="true" android:elevation="2dp" />
+            <ImageView android:id="@+id/avatar3" android:layout_width="60dp" android:layout_height="60dp" android:layout_margin="4dp" android:src="@drawable/avatar_3" android:scaleType="centerCrop" android:clickable="true" android:focusable="true" android:elevation="2dp" />
+            <ImageView android:id="@+id/avatar4" android:layout_width="60dp" android:layout_height="60dp" android:layout_margin="4dp" android:src="@drawable/avatar_4" android:scaleType="centerCrop" android:clickable="true" android:focusable="true" android:elevation="2dp" />
+            <ImageView android:id="@+id/avatar5" android:layout_width="60dp" android:layout_height="60dp" android:layout_margin="4dp" android:src="@drawable/avatar_5" android:scaleType="centerCrop" android:clickable="true" android:focusable="true" android:elevation="2dp" />
+            <ImageView android:id="@+id/avatar6" android:layout_width="60dp" android:layout_height="60dp" android:layout_margin="4dp" android:src="@drawable/avatar_6" android:scaleType="centerCrop" android:clickable="true" android:focusable="true" android:elevation="2dp" />
+            <ImageView android:id="@+id/avatar7" android:layout_width="60dp" android:layout_height="60dp" android:layout_margin="4dp" android:src="@drawable/avatar_7" android:scaleType="centerCrop" android:clickable="true" android:focusable="true" android:elevation="2dp" />
+            <ImageView android:id="@+id/avatar8" android:layout_width="60dp" android:layout_height="60dp" android:layout_margin="4dp" android:src="@drawable/avatar_8" android:scaleType="centerCrop" android:clickable="true" android:focusable="true" android:elevation="2dp" />
+            <ImageView android:id="@+id/avatar9" android:layout_width="60dp" android:layout_height="60dp" android:layout_margin="4dp" android:src="@drawable/avatar_9" android:scaleType="centerCrop" android:clickable="true" android:focusable="true" android:elevation="2dp" />
+            <ImageView android:id="@+id/avatar10" android:layout_width="60dp" android:layout_height="60dp" android:layout_margin="4dp" android:src="@drawable/avatar_10" android:scaleType="centerCrop" android:clickable="true" android:focusable="true" android:elevation="2dp" />
+            <ImageView android:id="@+id/avatar11" android:layout_width="60dp" android:layout_height="60dp" android:layout_margin="4dp" android:src="@drawable/avatar_11" android:scaleType="centerCrop" android:clickable="true" android:focusable="true" android:elevation="2dp" />
+            <ImageView android:id="@+id/avatar12" android:layout_width="60dp" android:layout_height="60dp" android:layout_margin="4dp" android:src="@drawable/avatar_12" android:scaleType="centerCrop" android:clickable="true" android:focusable="true" android:elevation="2dp" />
+
+        </GridLayout>
+
+    </ScrollView>
+
+    <Button
+        android:id="@+id/btnCancelAvatar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cancel"
+        android:layout_marginTop="16dp"
+        style="@style/Widget.MaterialComponents.Button.TextButton" />
+
+</LinearLayout>

@@ -1,0 +1,32 @@
+<resources>
+
+    <!-- App Name -->
+    <string name="app_name">IQora</string>
+
+    <!-- Navigation Drawer Required Strings -->
+    <string name="open_drawer">Open Drawer</string>
+    <string name="close_drawer">Close Drawer</string>
+
+    <!-- Navigation Header -->
+    <string name="user_name">User Name</string>
+    <string name="user_email">email@example.com</string>
+    <string name="profile_image">Profile Image</string>
+
+    <!-- Navigation Drawer Menu -->
+    <string name="nav_profile">Profile</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_saved_documents">Saved Documents</string>
+    <string name="nav_about">About App</string>
+    <string name="nav_logout">Logout</string>
+
+    <!-- Main Menu Features -->
+    <string name="feature_topic_generation">Topic Generator</string>
+    <string name="feature_title_creator">Title Creator</string>
+    <string name="feature_chapter_generate">Chapter Generator</string>
+    <string name="feature_summary_generator">RRL Summarizer</string>
+    <string name="feature_plagiarism_check">Plagiarism Checker</string>
+    <string name="feature_editing_tool">Grammar and APA</string>
+    <string name="feature_pdf_export">Doc Tools</string>
+    <string name="feature_ai_message">AI Chat</string>
+
+</resources>

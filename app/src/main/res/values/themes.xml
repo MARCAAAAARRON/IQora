@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ACTIVITY TRANSITION ANIMATIONS -->
+    <style name="AppWindowAnimations">
+        <item name="android:activityOpenEnterAnimation">@anim/slide_up_fade_in</item>
+        <item name="android:activityOpenExitAnimation">@anim/fade_out</item>
+        <item name="android:activityCloseEnterAnimation">@anim/fade_in</item>
+        <item name="android:activityCloseExitAnimation">@anim/slide_down_fade_out</item>
+    </style>
+
+    <!-- SPLASH TRANSITION (fade only) -->
+    <style name="SplashWindowAnimations">
+        <item name="android:activityOpenEnterAnimation">@anim/fade_in</item>
+        <item name="android:activityOpenExitAnimation">@anim/fade_out</item>
+        <item name="android:activityCloseEnterAnimation">@anim/fade_in</item>
+        <item name="android:activityCloseExitAnimation">@anim/fade_out</item>
+    </style>
+
+    <!-- MAIN APP THEME -->
+    <style name="Theme.ThesisSense" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/blue_primary</item>
+        <item name="colorPrimaryDark">@color/blue_dark</item>
+        <item name="colorAccent">@color/blue_accent</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowAnimationStyle">@style/AppWindowAnimations</item>
+    </style>
+
+    <!-- LOGIN THEME (Blue status bar) -->
+    <style name="Theme.ThesisSense.Login" parent="Theme.ThesisSense">
+        <item name="android:statusBarColor">@android:color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <!-- SPLASH SCREEN THEME -->
+    <style name="Theme.ThesisSense.Splash" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:windowBackground">@color/blue_primary</item>
+        <item name="android:statusBarColor">@color/blue_primary</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowAnimationStyle">@style/SplashWindowAnimations</item>
+    </style>
+
+</resources>

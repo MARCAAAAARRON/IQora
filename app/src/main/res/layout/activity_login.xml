@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    android:fillViewport="true">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- WHITE HEADER AREA -->
+        <View
+            android:id="@+id/blueHeader"
+            android:layout_width="match_parent"
+            android:layout_height="320dp"
+            android:background="@android:color/white" />
+
+        <!-- LOGO ON BLUE SECTION -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:layout_marginTop="50dp">
+
+            <ImageView
+                android:layout_width="130dp"
+                android:layout_height="130dp"
+                android:src="@drawable/inzaghi1"
+                android:contentDescription="IQora Logo" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="IQora"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="@color/blue_primary"
+                android:letterSpacing="0.05" />
+
+        </LinearLayout>
+
+        <!-- BLUE BOTTOM SECTION WITH FORM -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_below="@id/blueHeader"
+            android:paddingStart="28dp"
+            android:paddingEnd="28dp"
+            android:paddingTop="32dp"
+            android:paddingBottom="40dp">
+
+            <!-- WELCOME TEXT -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Welcome"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="@color/primary_blue"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="to IQora — Your Academic Writing Assistant"
+                android:textSize="14sp"
+                android:textColor="@color/text_secondary"
+                android:layout_marginBottom="28dp" />
+
+            <!-- EMAIL INPUT -->
+            <EditText
+                android:id="@+id/inputEmail"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:hint="Email Address"
+                android:textColorHint="@color/input_hint"
+                android:textSize="15sp"
+                android:textColor="@color/text_dark"
+                android:background="@drawable/login_input_bg"
+                android:inputType="textEmailAddress"
+                android:layout_marginBottom="14dp"
+                android:importantForAutofill="no" />
+
+            <!-- PASSWORD INPUT -->
+            <EditText
+                android:id="@+id/inputPassword"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:hint="Password"
+                android:textColorHint="@color/input_hint"
+                android:textSize="15sp"
+                android:textColor="@color/text_dark"
+                android:background="@drawable/login_input_bg"
+                android:inputType="textPassword"
+                android:layout_marginBottom="28dp"
+                android:importantForAutofill="no" />
+
+            <!-- LOGIN BUTTON -->
+            <Button
+                android:id="@+id/btnLogin"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="Login"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/blue_header"
+                android:textAllCaps="false"
+                android:background="@drawable/login_button_bg"
+                android:backgroundTint="@null"
+                app:backgroundTint="@null"
+                android:stateListAnimator="@null"
+                android:layout_marginBottom="20dp" />
+
+            <!-- SIGN UP LINK -->
+            <TextView
+                android:id="@+id/goToSignUp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Don't have an account? Sign Up"
+                android:textSize="14sp"
+                android:textColor="@color/primary_blue_light"
+                android:gravity="center"
+                android:paddingBottom="30dp" />
+
+        </LinearLayout>
+
+    </RelativeLayout>
+
+</ScrollView>

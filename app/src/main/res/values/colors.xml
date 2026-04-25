@@ -1,0 +1,87 @@
+<resources>
+    <!-- =============================== -->
+    <!-- 4-COLOR PALETTE                  -->
+    <!-- #355872  Primary Dark            -->
+    <!-- #7AAACE  Primary Medium          -->
+    <!-- #9CD5FF  Primary Light           -->
+    <!-- #F7F8F0  Background              -->
+    <!-- =============================== -->
+
+    <!-- Core Palette -->
+    <color name="white">#F7F8F0</color>
+    <color name="black">#355872</color>
+    <color name="gray">#7AAACE</color>
+
+    <!-- Background -->
+    <color name="light_gray">#F7F8F0</color>
+    <color name="background_gray">#F7F8F0</color>
+    <color name="white_bg">#F7F8F0</color>
+
+    <!-- Primary Palette -->
+    <color name="blue_primary">#355872</color>
+    <color name="blue_dark">#355872</color>
+    <color name="blue_header">#355872</color>
+    <color name="blue_accent">#7AAACE</color>
+    <color name="primary_blue">#355872</color>
+    <color name="primary_blue_dark">#355872</color>
+    <color name="primary_blue_light">#9CD5FF</color>
+
+    <!-- Legacy Blue (mapped to palette) -->
+    <color name="blue">#355872</color>
+    <color name="blue_light">#9CD5FF</color>
+
+    <!-- Input & Border -->
+    <color name="input_border">#7AAACE</color>
+    <color name="input_bg">#F7F8F0</color>
+    <color name="input_hint">#7AAACE</color>
+
+    <!-- Text Colors -->
+    <color name="text_dark">#355872</color>
+    <color name="text_secondary">#7AAACE</color>
+    <color name="text_link">#355872</color>
+
+    <!-- Material Purple Shades (mapped to palette) -->
+    <color name="purple_200">#9CD5FF</color>
+    <color name="purple_500">#7AAACE</color>
+    <color name="purple_700">#355872</color>
+
+    <!-- Teal (mapped to palette) -->
+    <color name="teal_200">#9CD5FF</color>
+    <color name="teal_700">#355872</color>
+
+    <!-- Red (mapped to palette) -->
+    <color name="red">#355872</color>
+    <color name="red_light">#9CD5FF</color>
+
+    <!-- Accent Colors (mapped to palette) -->
+    <color name="accent_green">#7AAACE</color>
+    <color name="accent_orange">#7AAACE</color>
+    <color name="accent_red">#355872</color>
+    <color name="accent_purple">#7AAACE</color>
+    <color name="accent_teal">#355872</color>
+    <color name="accent_pink">#7AAACE</color>
+
+    <!-- Avatar Colors (mapped to palette) -->
+    <color name="green">#7AAACE</color>
+    <color name="orange">#9CD5FF</color>
+    <color name="purple">#7AAACE</color>
+    <color name="teal">#355872</color>
+    <color name="brown">#355872</color>
+
+    <!-- Card Colors -->
+    <color name="card_background">#F7F8F0</color>
+    <color name="card_shadow">#7AAACE</color>
+
+    <!-- Feature Icon Circle Backgrounds -->
+    <color name="icon_bg_blue">#9CD5FF</color>
+    <color name="icon_bg_green">#9CD5FF</color>
+    <color name="icon_bg_orange">#9CD5FF</color>
+    <color name="icon_bg_purple">#9CD5FF</color>
+    <color name="icon_bg_red">#9CD5FF</color>
+    <color name="icon_bg_teal">#9CD5FF</color>
+    <color name="icon_bg_pink">#9CD5FF</color>
+
+    <!-- Bottom Nav -->
+    <color name="bottom_nav_active">#355872</color>
+    <color name="bottom_nav_inactive">#7AAACE</color>
+</resources>

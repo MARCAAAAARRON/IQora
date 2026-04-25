@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- REQUIRED FOR FIREBASE -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- REQUIRED FOR VOICE INPUT -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+    <!-- REQUIRED FOR NOTIFICATIONS -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    
+    <!-- REQUIRED FOR IMAGE PICKER (PROFILE PICTURE) -->
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" 
+        android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    
+    <!-- REQUIRED FOR PDF EXPORT TO DOWNLOADS FOLDER -->
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" 
+        android:maxSdkVersion="29" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ThesisSense">
+
+        <!-- ========================================================= -->
+        <!-- 🟦 NOTIFICATION RECEIVER (REQUIRED FOR DAILY TIPS) -->
+        <!-- ========================================================= -->
+        <receiver
+            android:name=".notifications.DailyNotificationReceiver"
+            android:exported="false" />
+        
+        <!-- ========================================================= -->
+        <!-- 🟦 THESIS COMPLETION REMINDER RECEIVER -->
+        <!-- ========================================================= -->
+        <receiver
+            android:name=".ThesisCompletionReceiver"
+            android:exported="false" />
+
+        <!-- ========================================================= -->
+        <!-- 🟦 SPLASH SCREEN (LAUNCHER / FIRST SCREEN) -->
+        <!-- ========================================================= -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.ThesisSense.Splash"
+            tools:ignore="MissingClass">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- ========================================================= -->
+        <!-- 🟦 AUTHENTICATION (LOGIN + SIGNUP) -->
+        <!-- ========================================================= -->
+        <activity android:name=".LoginActivity" android:exported="false" android:theme="@style/Theme.ThesisSense.Login" />
+        <activity android:name=".SignUpActivity" android:exported="false" android:theme="@style/Theme.ThesisSense.Login" />
+
+        <!-- ========================================================= -->
+        <!-- 🟦 MAIN MENU -->
+        <!-- ========================================================= -->
+        <activity android:name=".MainMenuActivity" android:exported="false" />
+
+        <!-- ========================================================= -->
+        <!-- 🟦 PROFILE SYSTEM -->
+        <!-- ========================================================= -->
+        <activity android:name=".ProfileActivity" android:exported="false" />
+        <activity android:name=".EditProfileActivity" android:exported="false" />
+
+        <!-- ========================================================= -->
+        <!-- 🟦 SETTINGS / INFO PAGES -->
+        <!-- ========================================================= -->
+        <activity android:name=".SettingsActivity" android:exported="false" />
+        <activity android:name=".SavedDocumentsActivity" android:exported="false" />
+        <activity android:name=".AboutActivity" android:exported="false" />
+
+        <!-- ========================================================= -->
+        <!-- 🟦 FEATURE TOOLS -->
+        <!-- ========================================================= -->
+        <activity android:name=".ToolsActivity" android:exported="false" />
+        <activity android:name=".TopicGeneratorActivity" android:exported="false" />
+        <activity android:name=".TitleCreatorActivity" android:exported="false" />
+        <activity android:name=".ChapterGeneratorActivity" android:exported="false" />
+        <activity android:name=".RRLSummaryActivity" android:exported="false" />
+        <activity android:name=".PlagiarismCheckActivity" android:exported="false" />
+        <activity android:name=".GrammarAPAActivity" android:exported="false" />
+        <activity android:name=".PDFExportActivity" android:exported="false" />
+        <activity android:name=".GroupManagementActivity" android:exported="false" />
+        <activity android:name=".GroupChatActivity" android:exported="false" />
+        <activity android:name=".AIChatActivity" android:exported="false" />
+
+        <activity android:name=".PracticeDefenseActivity" android:exported="false" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+    </application>
+
+</manifest>
